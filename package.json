@@ -1,0 +1,289 @@
+{
+  "name": "zovo-salesforce-sfdx-auditor",
+  "displayName": "Salesforce SFDX Config Audit",
+  "description": "Inspect sfdx-project.json, package.xml, PermissionSet and Profile XML files offline in VS Code: API versions, ModifyAllData and hygiene.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/zovo-salesforce-sfdx-auditor"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/zovo-salesforce-sfdx-auditor/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/zovo-salesforce-sfdx-auditor#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "salesforce",
+    "sfdx",
+    "apex",
+    "permissionset",
+    "profile",
+    "metadata",
+    "package.xml",
+    "audit",
+    "offline"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-salesforcesfdx.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-salesforcesfdx.viewer",
+        "displayName": "Salesforce SFDX Config Audit",
+        "selector": [
+          { "filenamePattern": "sfdx-project.json" },
+          { "filenamePattern": "project-scratch-def.json" },
+          { "filenamePattern": "package.xml" },
+          { "filenamePattern": "*.permissionset-meta.xml" },
+          { "filenamePattern": "*.profile-meta.xml" },
+          { "filenamePattern": "*.cls-meta.xml" },
+          { "filenamePattern": "*.trigger-meta.xml" }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoSalesforceSfdx.openWith",
+        "title": "Open in Salesforce SFDX Config Audit",
+        "category": "Salesforce SFDX Config Audit",
+        "icon": "$(settings-gear)"
+      },
+      {
+        "command": "zovoSalesforceSfdx.openSample",
+        "title": "Open the Sample SFDX Config",
+        "category": "Salesforce SFDX Config Audit"
+      },
+      {
+        "command": "zovoSalesforceSfdx.openWalkthrough",
+        "title": "Get Started",
+        "category": "Salesforce SFDX Config Audit"
+      },
+      {
+        "command": "zovoSalesforceSfdx.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Salesforce SFDX Config Audit"
+      },
+      {
+        "command": "zovoSalesforceSfdx.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Salesforce SFDX Config Audit"
+      },
+      {
+        "command": "zovoSalesforceSfdx.auditSalesforceSfdxConfig",
+        "title": "Audit Salesforce SFDX config (Pro, 1 free try)",
+        "category": "Salesforce SFDX Config Audit"
+      },
+      {
+        "command": "zovoSalesforceSfdx.diffSalesforceSfdxConfig",
+        "title": "Compare two Salesforce configs (Pro, 1 free try)",
+        "category": "Salesforce SFDX Config Audit"
+      },
+      {
+        "command": "zovoSalesforceSfdx.exportSalesforceSfdxInventory",
+        "title": "Export Salesforce config report (Pro, 1 free try)",
+        "category": "Salesforce SFDX Config Audit"
+      },
+      {
+        "command": "zovoSalesforceSfdx.zovoPro.auditSalesforceSfdxConfig",
+        "title": "Zovo Pro: Audit Salesforce SFDX config"
+      },
+      {
+        "command": "zovoSalesforceSfdx.zovoPro.diffSalesforceSfdxConfig",
+        "title": "Zovo Pro: Compare two Salesforce configs"
+      },
+      {
+        "command": "zovoSalesforceSfdx.zovoPro.exportSalesforceSfdxInventory",
+        "title": "Zovo Pro: Export Salesforce config report"
+      },
+      {
+        "command": "zovoSalesforceSfdx.zovoTitle.auditSalesforceSfdxConfig",
+        "title": "Zovo Pro: Audit Salesforce SFDX config"
+      },
+      {
+        "command": "zovoSalesforceSfdx.zovoTitle.diffSalesforceSfdxConfig",
+        "title": "Zovo Pro: Compare two Salesforce configs"
+      },
+      {
+        "command": "zovoSalesforceSfdx.zovoTitle.exportSalesforceSfdxInventory",
+        "title": "Zovo Pro: Export Salesforce config report"
+      },
+      {
+        "command": "zovoSalesforceSfdx.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoSalesforceSfdx.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoSalesforceSfdx.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoSalesforceSfdx.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoSalesforceSfdx.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoSalesforceSfdx.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoSalesforceSfdx.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoSalesforceSfdx.zovoTitle.auditSalesforceSfdxConfig",
+          "when": "activeCustomEditorId == 'zovo-salesforcesfdx.viewer' && config.zovoSalesforceSfdx.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoSalesforceSfdx.zovoTitle.diffSalesforceSfdxConfig",
+          "when": "activeCustomEditorId == 'zovo-salesforcesfdx.viewer' && config.zovoSalesforceSfdx.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoSalesforceSfdx.zovoTitle.exportSalesforceSfdxInventory",
+          "when": "activeCustomEditorId == 'zovo-salesforcesfdx.viewer' && config.zovoSalesforceSfdx.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoSalesforceSfdx.openWith",
+          "when": "resourceFilename =~ /^(sfdx-project\\.json|project-scratch-def\\.json|package\\.xml|.+\\.(permissionset|profile|cls|trigger)-meta\\.xml)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoSalesforceSfdx.zovoPro.auditSalesforceSfdxConfig",
+          "when": "resourceFilename =~ /^(sfdx-project\\.json|project-scratch-def\\.json|package\\.xml|.+\\.(permissionset|profile|cls|trigger)-meta\\.xml)$/i && !explorerResourceIsFolder && config.zovoSalesforceSfdx.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoSalesforceSfdx.zovoPro.diffSalesforceSfdxConfig",
+          "when": "resourceFilename =~ /^(sfdx-project\\.json|project-scratch-def\\.json|package\\.xml|.+\\.(permissionset|profile|cls|trigger)-meta\\.xml)$/i && !explorerResourceIsFolder && config.zovoSalesforceSfdx.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoSalesforceSfdx.zovoPro.exportSalesforceSfdxInventory",
+          "when": "resourceFilename =~ /^(sfdx-project\\.json|project-scratch-def\\.json|package\\.xml|.+\\.(permissionset|profile|cls|trigger)-meta\\.xml)$/i && !explorerResourceIsFolder && config.zovoSalesforceSfdx.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        { "command": "zovoSalesforceSfdx.auditSalesforceSfdxConfig", "when": "config.zovoSalesforceSfdx.showProTools" },
+        { "command": "zovoSalesforceSfdx.diffSalesforceSfdxConfig", "when": "config.zovoSalesforceSfdx.showProTools" },
+        { "command": "zovoSalesforceSfdx.exportSalesforceSfdxInventory", "when": "config.zovoSalesforceSfdx.showProTools" },
+        { "command": "zovoSalesforceSfdx.zovoPro.auditSalesforceSfdxConfig", "when": "false" },
+        { "command": "zovoSalesforceSfdx.zovoPro.diffSalesforceSfdxConfig", "when": "false" },
+        { "command": "zovoSalesforceSfdx.zovoPro.exportSalesforceSfdxInventory", "when": "false" },
+        { "command": "zovoSalesforceSfdx.zovoTitle.auditSalesforceSfdxConfig", "when": "false" },
+        { "command": "zovoSalesforceSfdx.zovoTitle.diffSalesforceSfdxConfig", "when": "false" },
+        { "command": "zovoSalesforceSfdx.zovoTitle.exportSalesforceSfdxInventory", "when": "false" }
+      ]
+    },
+    "configuration": {
+      "title": "Salesforce SFDX Config Audit",
+      "properties": {
+        "zovoSalesforceSfdx.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Salesforce SFDX and metadata files up to this size open in Salesforce SFDX Config Audit."
+        },
+        "zovoSalesforceSfdx.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed permissions, packages, metadata members and findings shown on one page."
+        },
+        "zovoSalesforceSfdx.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (config audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoSalesforceSfdx.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 Salesforce SFDX files open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoSalesforceSfdx.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.salesforcesfdx.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoSalesforceSfdx.start",
+        "title": "Get started with Salesforce SFDX Config Audit",
+        "description": "Inspect sfdx-project.json, package.xml, PermissionSet and Profile XML files offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Salesforce SFDX config",
+            "description": "Click any sfdx-project.json, package.xml or *.permissionset-meta.xml file in the Explorer, or run Open in Salesforce SFDX Config Audit.\n[Open the sample SFDX config](command:zovoSalesforceSfdx.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A sfdx-project.json file open in the viewer showing API version, package directories, aliases and hygiene findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoSalesforceSfdx.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}

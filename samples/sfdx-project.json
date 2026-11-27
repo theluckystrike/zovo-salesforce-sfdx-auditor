@@ -1,0 +1,23 @@
+{
+  "name": "acme-crm-core",
+  "namespace": "acmecrm",
+  "sfdcLoginUrl": "http://test.salesforce.com",
+  "sourceApiVersion": "52.0",
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "package": "AcmeCore",
+      "versionName": "Summer 26",
+      "versionNumber": "2.4.0.NEXT"
+    },
+    {
+      "path": "billing-app",
+      "package": "AcmeBilling",
+      "versionNumber": "1.2.0.NEXT"
+    }
+  ],
+  "packageAliases": {
+    "AcmeCore": "0Ho5e000000001ACAQ",
+    "AcmeCore@2.4.0-1": "04t5e000000002BCAY"
+  }
+}
